@@ -5,25 +5,25 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/screensavers.biogenesis/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2021-05-20 22:29+0000\n"
-"Last-Translator: Christian Gade <gade@kodi.tv>\n"
+"PO-Revision-Date: 2026-12-13 10:18+0000\n"
+"Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-look-and-feel/screensaver-biogenesis/ca_es/>\n"
 "Language: ca_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.6.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "BioGenesis screensaver"
-msgstr ""
+msgstr "Estalvi de pantalla BioGenesis"
 
 msgctxt "Addon Description"
 msgid "An implementation of John Conway's famous \"Game of Life\" with 3 custom coloring rules. A few basic rules govern which cells will live in the next generation depending on the cells current state and the number of its live neighbors.[CR][CR]Screenshots don't do this much justice as the motion of the system bordering between stability and chaos is what looks interesting.[CR][CR]Features:[CR] - 3 custom coloring rules are implemented each yielding interesting results.[CR] - Colony coloring color cells depending on the color of its 'parent' cells.[CR] - Lifetime coloring colors a cell depending on how long its been alive.[CR] - Neighbor coloring a cell depending on the configuration of its neighbors.[CR] - Many parameters are configurable in the settings."
-msgstr ""
+msgstr "Una implementació del famós «Joc de la vida» de John Conway amb 3 regles de coloració personalitzades. Unes quantes regles bàsiques determinen quines cèl·lules viuran en la generació següent segons l'estat actual de les cèl·lules i el nombre de veïnes vives.[CR][CR]Les captures de pantalla no li fan justícia, perquè el que el fa interessant és el moviment del sistema a la frontera entre l'estabilitat i el caos.[CR][CR]Característiques:[CR] - S'han implementat 3 regles de coloració personalitzades, cadascuna amb resultats interessants.[CR] - La coloració per colònia acoloreix les cèl·lules segons el color de les cèl·lules «mare».[CR] - La coloració per temps de vida acoloreix una cèl·lula segons quant de temps fa que és viva.[CR] - La coloració per veïnes acoloreix una cèl·lula segons la configuració de les seves veïnes.[CR] - Molts paràmetres es poden configurar a la configuració."
 
 # [Consistency] Make terms, settings names, brands and other minutiae, consistent throughout file.
 # [Capitalization] Avoid capitalizing every second word. See http://grammarist.com/capitalization/
@@ -39,32 +39,32 @@ msgstr "General"
 
 msgctxt "#30001"
 msgid "Minimum grid size"
-msgstr ""
+msgstr "Mida mínima de la quadrícula"
 
 msgctxt "#30002"
 msgid "Maximum grid size"
-msgstr ""
+msgstr "Mida màxima de la quadrícula"
 
 msgctxt "#30003"
 msgid "Reset time"
-msgstr ""
+msgstr "Temps de reinici"
 
 msgctxt "#30004"
 msgid "Preset change"
-msgstr ""
+msgstr "Canvi de predefinit"
 
 msgctxt "#30005"
 msgid "Minimum line size"
-msgstr ""
+msgstr "Mida mínima de la línia"
 
 msgctxt "#30006"
 msgid "Use colony colouring"
-msgstr ""
+msgstr "Utilitza la coloració per colònia"
 
 msgctxt "#30007"
 msgid "Use lifetime colouring"
-msgstr ""
+msgstr "Utilitza la coloració per temps de vida"
 
 msgctxt "#30008"
 msgid "Use neighbour colouring"
-msgstr ""
+msgstr "Utilitza la coloració per veïnes"
